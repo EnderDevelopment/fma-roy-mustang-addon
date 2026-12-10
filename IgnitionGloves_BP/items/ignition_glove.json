@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mustang:ignition_glove",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "ignition_glove"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Ignition Glove"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:wearable": {
+        "slot": "slot.weapon.offhand"
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 1.0,
+        "movement_modifier": 1.0
+      }
+    }
+  }
+}

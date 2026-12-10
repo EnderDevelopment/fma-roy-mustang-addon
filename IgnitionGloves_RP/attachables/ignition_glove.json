@@ -1,0 +1,25 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "mustang:ignition_glove",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/models/ignition_glove",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.ignition_glove"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.is_offhand = context.is_offhand ? 1 : 0;"
+        ]
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

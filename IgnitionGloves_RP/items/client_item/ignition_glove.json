@@ -1,0 +1,10 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:client_item": {
+    "description": {
+      "identifier": "mustang:ignition_glove",
+      "items": ["mustang:ignition_glove"],
+      "attachable": "mustang:ignition_glove"
+    }
+  }
+}

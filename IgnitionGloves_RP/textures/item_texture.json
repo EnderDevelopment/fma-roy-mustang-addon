@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:item_texture": {
+    "resource_pack_name": "ignition_gloves",
+    "texture_name": "atlas.items",
+    "texture_data": {
+      "ignition_glove": {
+        "textures": "textures/items/ignition_glove"
+      }
+    }
+  }
+}

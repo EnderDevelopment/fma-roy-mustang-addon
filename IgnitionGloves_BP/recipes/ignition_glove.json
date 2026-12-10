@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "mustang:ignition_glove"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "LLL",
+      "RFR",
+      "LLL"
+    ],
+    "key": {
+      "L": { "item": "minecraft:leather" },
+      "R": { "item": "minecraft:redstone" },
+      "F": { "item": "minecraft:fire_charge" }
+    },
+    "result": {
+      "item": "mustang:ignition_glove",
+      "count": 1
+    }
+  }
+}
